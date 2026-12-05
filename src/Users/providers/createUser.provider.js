@@ -13,6 +13,8 @@ async function createUserProvider(req, res) {
     try {
         const existingUser = await getUserByEmail(validatedData.email);
         if(existingUser){
+            console.log("validated data"+ validatedData);
+            console.log("exisiting user data"+ existingUser);
             return res.status(StatusCodes.CONFLICT).json({reason: "User already exists"});
         }
         const salt = await bcrypt.genSalt(10);

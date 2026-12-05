@@ -27,7 +27,7 @@ function configureApp(app, databaseMiddleware) {
 
   // 3. CORS configuration
   const allowedOrigins = [
-    "http://localhost:5174",
+    "http://localhost:5173",
     "https://smart-tasker-react.vercel.app",
     "https://smart-tasker-react-g0jcr7b81-kemo24.vercel.app",
   ];
